@@ -1,0 +1,43 @@
+# Environment variables (contains secrets — never commit)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# ML model binaries (large files — host on cloud storage or mount separately)
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.bin
+services/*.pkl
+ml_models/*.pkl
+ml_models/*.hdf5
+ml_models/*.h5
+
+# Temp files
+*.log
+*.tmp
+temp_*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
